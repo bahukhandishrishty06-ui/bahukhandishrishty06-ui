@@ -10,6 +10,13 @@
   </a>
 </div>
 
+<!-- Animated Pixel-Art Coding Girl -->
+<div align="center">
+  <img src="./assets/coding-girl.gif" width="480" alt="Animated pixel-art illustration of a girl in a soft lavender sweater and headphones sitting at a cozy white and pastel desk, typing on her laptop with glowing code, beside a moonlit starry window, plants, pastel books with a sleeping cat, a steaming heart mug, and a warm desk lamp." />
+</div>
+
+<br />
+
 <!-- Quick Links -->
 <div align="center">
   <a href="https://linkedin.com/in/shrishty-bahukhandi">
