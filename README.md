@@ -13,13 +13,13 @@
 <!-- Quick Links -->
 <div align="center">
   <a href="https://linkedin.com/in/shrishty-bahukhandi">
-    <img src="https://img.shields.io/badge/LinkedIn-7C3AED?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-7C3AED?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0xOSAzYTIgMiAwIDAgMSAyIDJ2MTRhMiAyIDAgMCAxLTIgMkg1YTIgMiAwIDAgMS0yLTJWNWEyIDIgMCAwIDEgMi0yaDE0bS0uNSAxNS41di01LjNhMy4yNiAzLjI2IDAgMCAwLTMuMjYtMy4yNmMtLjg1IDAtMS44NC41Mi0yLjI4IDEuM3YtMS4xMWgtMi43OXY4LjM3aDIuNzl2LTQuOTNjMC0uNzcuNjItMS40IDEuMzktMS40YTEuNCAxLjQgMCAwIDEgMS40IDEuNHY0LjkzaDIuNzVNNi44OCA4LjU2YTEuNjggMS42OCAwIDAgMCAxLjY4LTEuNjhjMC0uOTMtLjc1LTEuNjktMS42OC0xLjY5YTEuNjkgMS42OSAwIDAgMC0xLjY5IDEuNjljMCAuOTMuNzYgMS42OCAxLjY5IDEuNjhtMS4zOSA5Ljk0di04LjM3SDUuNXY4LjM3aDIuNzd6Ii8%2BPC9zdmc%2B" alt="LinkedIn" />
   </a>
   <a href="https://github.com/bahukhandishrishty06-ui">
-    <img src="https://img.shields.io/badge/GitHub-4C1D95?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
+    <img src="https://img.shields.io/badge/GitHub-4C1D95?style=flat-square&labelColor=4C1D95&logo=github&logoColor=white" alt="GitHub" />
   </a>
   <a href="https://shrishty-portfolioo.vercel.app">
-    <img src="https://img.shields.io/badge/Portfolio-A855F7?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" />
+    <img src="https://img.shields.io/badge/Portfolio-A855F7?style=flat-square&labelColor=A855F7&logo=vercel&logoColor=white" alt="Portfolio" />
   </a>
 </div>
 
@@ -83,12 +83,12 @@ I am a Computer Science undergraduate focused on turning core CS fundamentals in
 <br />
 
 <div align="center">
-  <img src="https://img.shields.io/badge/Python%20(Basics)-F3EEFF?style=flat-square&labelColor=F3EEFF&color=E6D9FC&logo=python&logoColor=6D28D9" alt="Python Basics" />
+  <img src="https://img.shields.io/badge/Python%20%28Basics%29-F3EEFF?style=flat-square&labelColor=F3EEFF&color=E6D9FC&logo=python&logoColor=6D28D9" alt="Python Basics" />
   <img src="https://img.shields.io/badge/HTML-F3EEFF?style=flat-square&labelColor=F3EEFF&color=E6D9FC&logo=html5&logoColor=6D28D9" alt="HTML" />
   <img src="https://img.shields.io/badge/CSS-F3EEFF?style=flat-square&labelColor=F3EEFF&color=E6D9FC&logo=css&logoColor=6D28D9" alt="CSS" />
   <img src="https://img.shields.io/badge/Git-F3EEFF?style=flat-square&labelColor=F3EEFF&color=E6D9FC&logo=git&logoColor=6D28D9" alt="Git" />
   <img src="https://img.shields.io/badge/GitHub-F3EEFF?style=flat-square&labelColor=F3EEFF&color=E6D9FC&logo=github&logoColor=6D28D9" alt="GitHub" />
-  <img src="https://img.shields.io/badge/VS%20Code-F3EEFF?style=flat-square&labelColor=F3EEFF&color=E6D9FC&logo=visualstudiocode&logoColor=6D28D9" alt="VS Code" />
+  <img src="https://img.shields.io/badge/VS%20Code-F3EEFF?style=flat-square&labelColor=F3EEFF&color=E6D9FC&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzZEMjhEOSI%2BPHBhdGggZD0iTTE3LjUgMi41TDkuNyA5LjYgNS4yIDYuMiAzLjUgNy4ydjkuNmwxLjcgMSA0LjUtMy40IDcuOCA3LjEgMy0xLjRWMy45bC0zLTEuNHptMCA0LjN2MTAuNEwxMi4zIDEybDUuMi01LjJ6TTUuOCAxNC4zVjkuN0w4LjQgMTJsLTIuNiAyLjN6Ii8%2BPC9zdmc%2B" alt="VS Code" />
 </div>
 
 ## Currently Learning
@@ -96,11 +96,11 @@ I am a Computer Science undergraduate focused on turning core CS fundamentals in
 > Areas I am actively studying and practicing — not yet advanced skills.
 
 <div align="center">
-  <img src="https://img.shields.io/badge/Python%20Development-FAF7FF?style=flat-square&logo=python&logoColor=7C3AED" alt="Python Development" />
-  <img src="https://img.shields.io/badge/SQL-FAF7FF?style=flat-square" alt="SQL" />
-  <img src="https://img.shields.io/badge/Data%20Structures%20%26%20Algorithms-FAF7FF?style=flat-square" alt="Data Structures and Algorithms" />
-  <img src="https://img.shields.io/badge/Full%20Stack%20Development-FAF7FF?style=flat-square" alt="Full Stack Development" />
-  <img src="https://img.shields.io/badge/AI%20%26%20Machine%20Learning-FAF7FF?style=flat-square" alt="AI and Machine Learning" />
+  <img src="https://img.shields.io/badge/Python%20Development-FAF7FF?style=flat-square&labelColor=F3EEFF&color=EDE9FE&logo=python&logoColor=7C3AED" alt="Python Development" />
+  <img src="https://img.shields.io/badge/SQL-EDE9FE?style=flat-square" alt="SQL" />
+  <img src="https://img.shields.io/badge/Data%20Structures%20%26%20Algorithms-EDE9FE?style=flat-square" alt="Data Structures and Algorithms" />
+  <img src="https://img.shields.io/badge/Full%20Stack%20Development-EDE9FE?style=flat-square" alt="Full Stack Development" />
+  <img src="https://img.shields.io/badge/AI%20%26%20Machine%20Learning-EDE9FE?style=flat-square" alt="AI and Machine Learning" />
 </div>
 
 <br />
@@ -113,9 +113,9 @@ I am a Computer Science undergraduate focused on turning core CS fundamentals in
 
 ### 1. PayGuard — LLM Firewall for Payment Agents
 
-[![View Repository](https://img.shields.io/badge/Repository-llm--firewall--razorpay-6D28D9?style=flat-square&logo=github&logoColor=white)](https://github.com/bahukhandishrishty06-ui/llm-firewall-razorpay)
-![Status](https://img.shields.io/badge/Track-Razorpay%20AI%20Buildathon-E9D5FF?style=flat-square&labelColor=F3EEFF)
-![Stack](https://img.shields.io/badge/Stack-Python%20%7C%20FastAPI%20%7C%20React%20%7C%20SQLite-FAF7FF?style=flat-square)
+[![View Repository](https://img.shields.io/badge/Repository-llm--firewall--razorpay-6D28D9?style=flat-square&labelColor=4C1D95&logo=github&logoColor=white)](https://github.com/bahukhandishrishty06-ui/llm-firewall-razorpay)
+![Track](https://img.shields.io/badge/Track-Razorpay%20AI%20Buildathon-E9D5FF?style=flat-square&labelColor=F3EEFF)
+![Stack](https://img.shields.io/badge/Stack-Python%20%7C%20FastAPI%20%7C%20React%20%7C%20SQLite-EDE9FE?style=flat-square&labelColor=F3EEFF)
 
 A runtime security firewall built to sit between users and payment-support LLM agents, inspecting both incoming messages and proposed tool calls before financial actions execute.
 
@@ -130,7 +130,7 @@ A runtime security firewall built to sit between users and payment-support LLM a
 ### 2. Krishi Vaani — Agricultural Information Assistant
 
 ![Status](https://img.shields.io/badge/Status-Planned%20%2F%20In%20Progress-FCE7F3?style=flat-square&labelColor=FDF2F8)
-![Domain](https://img.shields.io/badge/Domain-AgriTech%20%26%20Applied%20AI-FAF7FF?style=flat-square)
+![Domain](https://img.shields.io/badge/Domain-AgriTech%20%26%20Applied%20AI-EDE9FE?style=flat-square&labelColor=F3EEFF)
 
 An agricultural technology project aimed at helping farmers access clear, practical farming information through an approachable and simple user experience.
 
@@ -198,7 +198,7 @@ An agricultural technology project aimed at helping farmers access clear, practi
 <div align="center">
   <p>Always happy to connect about internships, collaborative projects, computer science, and applied AI.</p>
   <a href="https://linkedin.com/in/shrishty-bahukhandi">
-    <img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-7C3AED?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" />
+    <img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-7C3AED?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0xOSAzYTIgMiAwIDAgMSAyIDJ2MTRhMiAyIDAgMCAxLTIgMkg1YTIgMiAwIDAgMS0yLTJWNWEyIDIgMCAwIDEgMi0yaDE0bS0uNSAxNS41di01LjNhMy4yNiAzLjI2IDAgMCAwLTMuMjYtMy4yNmMtLjg1IDAtMS44NC41Mi0yLjI4IDEuM3YtMS4xMWgtMi43OXY4LjM3aDIuNzl2LTQuOTNjMC0uNzcuNjItMS40IDEuMzktMS40YTEuNCAxLjQgMCAwIDEgMS40IDEuNHY0LjkzaDIuNzVNNi44OCA4LjU2YTEuNjggMS42OCAwIDAgMCAxLjY4LTEuNjhjMC0uOTMtLjc1LTEuNjktMS42OC0xLjY5YTEuNjkgMS42OSAwIDAgMC0xLjY5IDEuNjljMCAuOTMuNzYgMS42OCAxLjY5IDEuNjhtMS4zOSA5Ljk0di04LjM3SDUuNXY4LjM3aDIuNzd6Ii8%2BPC9zdmc%2B" alt="Connect on LinkedIn" />
   </a>
   &nbsp;
   <a href="https://github.com/bahukhandishrishty06-ui">
