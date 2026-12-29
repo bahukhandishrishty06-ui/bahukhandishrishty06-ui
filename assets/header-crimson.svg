@@ -1,55 +1,55 @@
 <svg width="100%" viewBox="0 0 1200 290" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="headerTitle headerDesc">
   <title id="headerTitle">Shrishty Bahukhandi — GitHub Profile Banner</title>
-  <desc id="headerDesc">A soft baby pink and white animated banner introducing Shrishty Bahukhandi, developer and aspiring AI/ML engineer.</desc>
+  <desc id="headerDesc">A soft red, crimson, and white animated banner introducing Shrishty Bahukhandi, developer and aspiring AI/ML engineer.</desc>
 
   <defs>
     <linearGradient id="bgGrad" x1="0" y1="0" x2="1200" y2="290" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#FFFFFF"/>
-      <stop offset="48%" stop-color="#FFF7FA"/>
-      <stop offset="100%" stop-color="#FCE7F3"/>
+      <stop offset="50%" stop-color="#FFF5F5"/>
+      <stop offset="100%" stop-color="#FEE2E2"/>
     </linearGradient>
 
-    <radialGradient id="blobPink" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#F9A8D4" stop-opacity="0.45"/>
-      <stop offset="100%" stop-color="#F9A8D4" stop-opacity="0"/>
+    <radialGradient id="blobRed" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FCA5A5" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#FCA5A5" stop-opacity="0"/>
     </radialGradient>
 
-    <radialGradient id="blobBlush" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#FBCFE8" stop-opacity="0.65"/>
-      <stop offset="100%" stop-color="#FBCFE8" stop-opacity="0"/>
+    <radialGradient id="blobRose" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FECACA" stop-opacity="0.58"/>
+      <stop offset="100%" stop-color="#FECACA" stop-opacity="0"/>
     </radialGradient>
 
-    <radialGradient id="blobCream" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#FFE4EC" stop-opacity="0.6"/>
-      <stop offset="100%" stop-color="#FFE4EC" stop-opacity="0"/>
+    <radialGradient id="blobCrimson" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFE4E6" stop-opacity="0.62"/>
+      <stop offset="100%" stop-color="#FFE4E6" stop-opacity="0"/>
     </radialGradient>
 
     <linearGradient id="nameGrad" x1="280" y1="110" x2="920" y2="170" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#831843"/>
-      <stop offset="52%" stop-color="#BE185D"/>
-      <stop offset="100%" stop-color="#EC4899"/>
+      <stop offset="0%" stop-color="#7F1D1D"/>
+      <stop offset="52%" stop-color="#B91C1C"/>
+      <stop offset="100%" stop-color="#DC2626"/>
     </linearGradient>
 
     <linearGradient id="waveBack" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#FBCFE8" stop-opacity="0.58"/>
-      <stop offset="50%" stop-color="#FCE7F3" stop-opacity="0.55"/>
-      <stop offset="100%" stop-color="#FFE4E6" stop-opacity="0.58"/>
+      <stop offset="0%" stop-color="#FECACA" stop-opacity="0.6"/>
+      <stop offset="50%" stop-color="#FEE2E2" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#FECDD3" stop-opacity="0.6"/>
     </linearGradient>
 
     <linearGradient id="waveFront" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#F9A8D4" stop-opacity="0.34"/>
-      <stop offset="50%" stop-color="#FBCFE8" stop-opacity="0.4"/>
-      <stop offset="100%" stop-color="#FECDD3" stop-opacity="0.34"/>
+      <stop offset="0%" stop-color="#FCA5A5" stop-opacity="0.34"/>
+      <stop offset="50%" stop-color="#F87171" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#FDA4AF" stop-opacity="0.34"/>
     </linearGradient>
 
     <linearGradient id="borderGrad" x1="0" y1="0" x2="1200" y2="290" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#FCE7F3"/>
-      <stop offset="50%" stop-color="#FBCFE8"/>
-      <stop offset="100%" stop-color="#F9A8D4"/>
+      <stop offset="0%" stop-color="#FEE2E2"/>
+      <stop offset="50%" stop-color="#FECACA"/>
+      <stop offset="100%" stop-color="#FCA5A5"/>
     </linearGradient>
 
     <pattern id="dotGrid" x="0" y="0" width="28" height="28" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="1.15" fill="#F472B6" fill-opacity="0.22"/>
+      <circle cx="2" cy="2" r="1.15" fill="#DC2626" fill-opacity="0.18"/>
     </pattern>
 
     <clipPath id="cardClip">
@@ -109,24 +109,24 @@
     <rect x="2" y="2" width="1196" height="286" rx="22" fill="url(#bgGrad)"/>
 
     <!-- Subtle Ambient Aurora Blobs -->
-    <ellipse class="blob-a" cx="210" cy="70" rx="260" ry="180" fill="url(#blobPink)"/>
-    <ellipse class="blob-b" cx="980" cy="60" rx="250" ry="175" fill="url(#blobCream)"/>
-    <ellipse class="blob-c" cx="620" cy="235" rx="330" ry="130" fill="url(#blobBlush)"/>
+    <ellipse class="blob-a" cx="210" cy="70" rx="260" ry="180" fill="url(#blobRed)"/>
+    <ellipse class="blob-b" cx="980" cy="60" rx="250" ry="175" fill="url(#blobCrimson)"/>
+    <ellipse class="blob-c" cx="620" cy="235" rx="330" ry="130" fill="url(#blobRose)"/>
 
     <!-- Subtle Geometric Dot Grid -->
     <rect x="2" y="2" width="1196" height="286" fill="url(#dotGrid)"/>
 
     <!-- Minimal Accent Geometry (Top Corners) -->
-    <g opacity="0.7">
-      <circle cx="96" cy="62" r="24" stroke="#F9A8D4" stroke-width="1.2" stroke-dasharray="4 5"/>
-      <circle class="spark" cx="120" cy="48" r="3" fill="#EC4899"/>
-      <circle class="spark-2" cx="82" cy="128" r="2.2" fill="#FB7185" fill-opacity="0.7"/>
-      <path class="spark-3" d="M148 92 L150.5 98.5 L157 101 L150.5 103.5 L148 110 L145.5 103.5 L139 101 L145.5 98.5 Z" fill="#F472B6" fill-opacity="0.6"/>
+    <g opacity="0.72">
+      <circle cx="96" cy="62" r="24" stroke="#FCA5A5" stroke-width="1.2" stroke-dasharray="4 5"/>
+      <circle class="spark" cx="120" cy="48" r="3" fill="#DC2626"/>
+      <circle class="spark-2" cx="82" cy="128" r="2.2" fill="#E11D48" fill-opacity="0.72"/>
+      <path class="spark-3" d="M148 92 L150.5 98.5 L157 101 L150.5 103.5 L148 110 L145.5 103.5 L139 101 L145.5 98.5 Z" fill="#DC2626" fill-opacity="0.55"/>
 
-      <circle cx="1096" cy="78" r="30" stroke="#FBCFE8" stroke-width="1.2" stroke-dasharray="3 6"/>
-      <circle class="spark-2" cx="1062" cy="54" r="2.8" fill="#F472B6"/>
-      <path class="spark" d="M1044 114 L1046 119 L1051 121 L1046 123 L1044 128 L1042 123 L1037 121 L1042 119 Z" fill="#FB7185" fill-opacity="0.5"/>
-      <circle class="spark-3" cx="1126" cy="126" r="2.2" fill="#EC4899" fill-opacity="0.65"/>
+      <circle cx="1096" cy="78" r="30" stroke="#FECACA" stroke-width="1.2" stroke-dasharray="3 6"/>
+      <circle class="spark-2" cx="1062" cy="54" r="2.8" fill="#EF4444"/>
+      <path class="spark" d="M1044 114 L1046 119 L1051 121 L1046 123 L1044 128 L1042 123 L1037 121 L1042 119 Z" fill="#B91C1C" fill-opacity="0.5"/>
+      <circle class="spark-3" cx="1126" cy="126" r="2.2" fill="#DC2626" fill-opacity="0.65"/>
     </g>
 
     <!-- Bottom Animated Waves -->
@@ -150,11 +150,11 @@
 
     <!-- Eyebrow Pill -->
     <g class="fade-up delay-1">
-      <rect x="404" y="54" width="392" height="30" rx="15" fill="#FFFFFF" fill-opacity="0.9" stroke="#FBCFE8" stroke-width="1.2"/>
-      <circle cx="424" cy="69" r="3.5" fill="#EC4899">
+      <rect x="404" y="54" width="392" height="30" rx="15" fill="#FFFFFF" fill-opacity="0.92" stroke="#FECACA" stroke-width="1.2"/>
+      <circle cx="424" cy="69" r="3.5" fill="#DC2626">
         <animate attributeName="opacity" values="1;0.35;1" dur="2.6s" repeatCount="indefinite"/>
       </circle>
-      <text x="606" y="73" text-anchor="middle" class="mono" font-size="11.2" fill="#BE185D">
+      <text x="606" y="73" text-anchor="middle" class="mono" font-size="11.2" fill="#991B1B">
         DEVELOPER  ·  AI &amp; ML  ·  SECURITY
       </text>
     </g>
@@ -171,8 +171,8 @@
       <text x="600" y="186" text-anchor="middle" class="subtitle" font-size="19" fill="#475569">
         Building thoughtful, practical, and secure technology from India
       </text>
-      <line x1="538" y1="206" x2="662" y2="206" stroke="#F9A8D4" stroke-width="1.6" stroke-linecap="round"/>
-      <text x="600" y="228" text-anchor="middle" class="mono" font-size="11" fill="#DB2777" fill-opacity="0.88">
+      <line x1="538" y1="206" x2="662" y2="206" stroke="#FCA5A5" stroke-width="1.6" stroke-linecap="round"/>
+      <text x="600" y="228" text-anchor="middle" class="mono" font-size="11" fill="#B91C1C" fill-opacity="0.9">
         Dehradun, India  ·  Aspiring AI/ML Engineer
       </text>
     </g>
