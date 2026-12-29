@@ -1,6 +1,6 @@
 <!-- Hero Banner -->
 <div align="center">
-  <img src="./assets/header.svg" width="100%" alt="Shrishty Bahukhandi — Developer, Aspiring AI/ML Engineer, Security Enthusiast" />
+  <img src="./assets/header.svg?v=pink" width="100%" alt="Shrishty Bahukhandi — Developer, Aspiring AI/ML Engineer, Security Enthusiast" />
 </div>
 
 <!-- Typing Animation -->
@@ -12,7 +12,7 @@
 
 <!-- Animated Pixel-Art Coding Girl -->
 <div align="center">
-  <img src="./assets/coding-girl.gif" width="480" alt="Animated pixel-art illustration of a girl in a baby pink sweater and headphones sitting at a cozy white and blush desk, typing on her laptop with glowing code, beside a rosy moonlit starry window, plants, pastel books with a sleeping cat, a steaming heart mug, and a warm desk lamp." />
+  <img src="./assets/coding-girl.gif?v=pink" width="480" alt="Animated pixel-art illustration of a girl in a baby pink sweater and headphones sitting at a cozy white and blush desk, typing on her laptop with glowing code, beside a rosy moonlit starry window, plants, pastel books with a sleeping cat, a steaming heart mug, and a warm desk lamp." />
 </div>
 
 <br />
@@ -33,7 +33,7 @@
 <br />
 
 <div align="center">
-  <img src="./assets/divider.svg" width="100%" alt="" />
+  <img src="./assets/divider.svg?v=pink" width="100%" alt="" />
 </div>
 
 ## About Me
@@ -62,7 +62,7 @@ I enjoy turning ideas into clean, reliable, and useful software. Right now, I'm 
 <br />
 
 <div align="center">
-  <img src="./assets/divider.svg" width="100%" alt="" />
+  <img src="./assets/divider.svg?v=pink" width="100%" alt="" />
 </div>
 
 ## Tech Stack & Foundations
@@ -101,7 +101,7 @@ I enjoy turning ideas into clean, reliable, and useful software. Right now, I'm 
 <br />
 
 <div align="center">
-  <img src="./assets/divider.svg" width="100%" alt="" />
+  <img src="./assets/divider.svg?v=pink" width="100%" alt="" />
 </div>
 
 ## GitHub Analytics
@@ -124,16 +124,16 @@ I enjoy turning ideas into clean, reliable, and useful software. Right now, I'm 
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bahukhandishrishty06-ui/bahukhandishrishty06-ui/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/bahukhandishrishty06-ui/bahukhandishrishty06-ui/output/github-contribution-grid-snake.svg" />
-    <img alt="Animated GitHub contribution grid snake" src="https://raw.githubusercontent.com/bahukhandishrishty06-ui/bahukhandishrishty06-ui/output/github-contribution-grid-snake.svg" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bahukhandishrishty06-ui/bahukhandishrishty06-ui/output/github-contribution-grid-snake-dark.svg?v=pink" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/bahukhandishrishty06-ui/bahukhandishrishty06-ui/output/github-contribution-grid-snake.svg?v=pink" />
+    <img alt="Animated GitHub contribution grid snake" src="https://raw.githubusercontent.com/bahukhandishrishty06-ui/bahukhandishrishty06-ui/output/github-contribution-grid-snake.svg?v=pink" width="100%" />
   </picture>
 </div>
 
 <br />
 
 <div align="center">
-  <img src="./assets/divider.svg" width="100%" alt="" />
+  <img src="./assets/divider.svg?v=pink" width="100%" alt="" />
 </div>
 
 ## Learning Goals
@@ -169,5 +169,5 @@ I enjoy turning ideas into clean, reliable, and useful software. Right now, I'm 
 
 <!-- Closing Banner -->
 <div align="center">
-  <img src="./assets/footer.svg" width="100%" alt="Thanks for stopping by — Shrishty Bahukhandi" />
+  <img src="./assets/footer.svg?v=pink" width="100%" alt="Thanks for stopping by — Shrishty Bahukhandi" />
 </div>
