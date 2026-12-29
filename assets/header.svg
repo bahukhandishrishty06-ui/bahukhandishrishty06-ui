@@ -1,6 +1,6 @@
 <svg width="100%" viewBox="0 0 1200 290" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="headerTitle headerDesc">
   <title id="headerTitle">Shrishty Bahukhandi — GitHub Profile Banner</title>
-  <desc id="headerDesc">A soft lavender and white animated banner introducing Shrishty Bahukhandi, BSc Computer Science student and aspiring AI/ML engineer.</desc>
+  <desc id="headerDesc">A soft lavender and white animated banner introducing Shrishty Bahukhandi, developer and aspiring AI/ML engineer.</desc>
 
   <defs>
     <linearGradient id="bgGrad" x1="0" y1="0" x2="1200" y2="290" gradientUnits="userSpaceOnUse">
@@ -155,7 +155,7 @@
         <animate attributeName="opacity" values="1;0.35;1" dur="2.6s" repeatCount="indefinite"/>
       </circle>
       <text x="606" y="73" text-anchor="middle" class="mono" font-size="11.2" fill="#6D28D9">
-        CS STUDENT  ·  AI &amp; ML  ·  SECURITY
+        DEVELOPER  ·  AI &amp; ML  ·  SECURITY
       </text>
     </g>
 
@@ -173,7 +173,7 @@
       </text>
       <line x1="538" y1="206" x2="662" y2="206" stroke="#C4B5FD" stroke-width="1.6" stroke-linecap="round"/>
       <text x="600" y="228" text-anchor="middle" class="mono" font-size="11" fill="#7C3AED" fill-opacity="0.85">
-        BSc Computer Science @ DIT University
+        Dehradun, India  ·  Aspiring AI/ML Engineer
       </text>
     </g>
   </g>

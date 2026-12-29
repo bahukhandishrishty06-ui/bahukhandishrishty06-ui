@@ -1,12 +1,12 @@
 <!-- Hero Banner -->
 <div align="center">
-  <img src="./assets/header.svg" width="100%" alt="Shrishty Bahukhandi — CS Student, Aspiring AI/ML Engineer, Security Enthusiast" />
+  <img src="./assets/header.svg" width="100%" alt="Shrishty Bahukhandi — Developer, Aspiring AI/ML Engineer, Security Enthusiast" />
 </div>
 
 <!-- Typing Animation -->
 <div align="center">
   <a href="https://github.com/bahukhandishrishty06-ui">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=1100&color=6D28D9&center=true&vCenter=true&width=720&height=46&lines=BSc+Computer+Science+Student+%40+DIT+University;Aspiring+AI%2FML+Engineer;Exploring+Full+Stack+Development+%26+App+Security;Building+Practical%2C+Human-Centered+Technology" alt="Typing animation: BSc Computer Science Student at DIT University, Aspiring AI/ML Engineer, Exploring Full Stack Development and App Security, Building Practical Human-Centered Technology" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=1100&color=6D28D9&center=true&vCenter=true&width=720&height=46&lines=Developer+%26+Aspiring+AI%2FML+Engineer;Exploring+Full+Stack+Development+%26+App+Security;Building+Practical%2C+Human-Centered+Technology;Always+Learning+One+Step+at+a+Time" alt="Typing animation: Developer and Aspiring AI/ML Engineer, Exploring Full Stack Development and App Security, Building Practical Human-Centered Technology, Always Learning One Step at a Time" />
   </a>
 </div>
 
@@ -43,10 +43,8 @@ $ python3 -c "import shrishty; shrishty.whoami()"
 
 {
     "name": "Shrishty Bahukhandi",
-    "education": "BSc Computer Science",
-    "university": "DIT University",
+    "role": "Developer & Aspiring AI/ML Engineer",
     "location": "Dehradun, India",
-    "goal": "Aspiring AI/ML Engineer",
     "interests": [
         "Artificial Intelligence & Machine Learning",
         "Software & Full Stack Development",
@@ -57,7 +55,7 @@ $ python3 -c "import shrishty; shrishty.whoami()"
 }
 ```
 
-I am a Computer Science undergraduate focused on turning core CS fundamentals into practical software. I enjoy exploring the intersection of **artificial intelligence**, **web development**, and **security** — learning by building real projects, reading how systems fail, and steadily strengthening my engineering foundations.
+I am an aspiring AI/ML engineer and developer focused on turning core programming fundamentals into practical software. I enjoy exploring the intersection of **artificial intelligence**, **web development**, and **security** — learning steadily by experimenting, understanding how systems work, and strengthening my engineering foundations.
 
 ---
 
@@ -65,10 +63,10 @@ I am a Computer Science undergraduate focused on turning core CS fundamentals in
 
 | Aspect | Status |
 | :--- | :--- |
-| **Education** | BSc Computer Science · DIT University, India |
+| **Based In** | Dehradun, India |
 | **Primary Direction** | Foundations for AI/ML Engineering & Software Development |
-| **Currently Building** | Strengthening skills through hands-on projects in Python, web tech, and LLM security |
-| **Open To** | Internships, collaborative student projects, and learning opportunities |
+| **Currently Focusing On** | Strengthening skills in Python, SQL, DSA, web development, and AI/ML fundamentals |
+| **Open To** | Internships, collaborations, and learning opportunities |
 | **Mindset** | Consistent progress over perfection — document honestly, build deliberately |
 
 <br />
@@ -109,46 +107,6 @@ I am a Computer Science undergraduate focused on turning core CS fundamentals in
   <img src="https://img.shields.io/badge/Full%20Stack%20Development-EDE9FE?style=flat-square" alt="Full Stack Development" />
   <img src="https://img.shields.io/badge/AI%20%26%20Machine%20Learning-EDE9FE?style=flat-square" alt="AI and Machine Learning" />
 </div>
-
-<br />
-
-<div align="center">
-  <img src="./assets/divider.svg" width="100%" alt="" />
-</div>
-
-## Featured Projects
-
-### 1. PayGuard — LLM Firewall for Payment Agents
-
-[![View Repository](https://img.shields.io/badge/Repository-llm--firewall--razorpay-6D28D9?style=flat-square&labelColor=4C1D95&logo=github&logoColor=white)](https://github.com/bahukhandishrishty06-ui/llm-firewall-razorpay)
-![Track](https://img.shields.io/badge/Track-Razorpay%20AI%20Buildathon-E9D5FF?style=flat-square&labelColor=F3EEFF)
-![Stack](https://img.shields.io/badge/Stack-Python%20%7C%20FastAPI%20%7C%20React%20%7C%20SQLite-EDE9FE?style=flat-square&labelColor=F3EEFF)
-
-A runtime security firewall built to sit between users and payment-support LLM agents, inspecting both incoming messages and proposed tool calls before financial actions execute.
-
-- **Two-Layer Runtime Screening:** Separates pre-execution input screening (Layer 1) from post-decision tool-call validation (Layer 2) inside a unified orchestration pipeline.
-- **Prompt Injection & Obfuscation Detection:** Combines 70+ regex heuristic patterns, Unicode homoglyph normalization, and zero-width / leetspeak deobfuscation with optional Groq semantic analysis.
-- **Action Policy Enforcement:** Validates proposed `check_order`, `issue_refund`, and `apply_discount` calls against hardcoded mandate limits (such as refund amount caps, discount ceilings, 30-day windows, and per-session velocity limits), plus anomaly and context checks.
-- **Fail-Closed Refund Architecture:** Refunds cannot execute on a customer statement alone; they require an authenticated customer context and trusted back-office verified evidence linked to the exact order.
-- **Engineering Setup:** Includes a FastAPI REST service, React 19 frontend, SQLite decision audit log, unit tests, and an evaluation/latency benchmarking suite using a labeled synthetic corpus.
-
----
-
-### 2. Krishi Vaani — Agricultural Information Assistant
-
-![Status](https://img.shields.io/badge/Status-Planned%20%2F%20In%20Progress-FCE7F3?style=flat-square&labelColor=FDF2F8)
-![Domain](https://img.shields.io/badge/Domain-AgriTech%20%26%20Applied%20AI-EDE9FE?style=flat-square&labelColor=F3EEFF)
-
-An agricultural technology project aimed at helping farmers access clear, practical farming information through an approachable and simple user experience.
-
-**Planned Capabilities** *(in design and development — not yet implemented)*:
-
-- Plant disease identification through uploaded crop or leaf images
-- Clear explanations of disease causes and possible remedies
-- Crop recommendations tailored to relevant growing conditions
-- Weather-related farming insights for day-to-day planning
-- Agricultural market price information
-- Simple, accessible user experience designed for ease of use
 
 <br />
 
@@ -203,7 +161,7 @@ An agricultural technology project aimed at helping farmers access clear, practi
 ## Connect With Me
 
 <div align="center">
-  <p>Always happy to connect about internships, collaborative projects, computer science, and applied AI.</p>
+  <p>Always happy to connect about internships, collaborations, software development, and applied AI.</p>
   <a href="https://linkedin.com/in/shrishty-bahukhandi">
     <img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-7C3AED?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0xOSAzYTIgMiAwIDAgMSAyIDJ2MTRhMiAyIDAgMCAxLTIgMkg1YTIgMiAwIDAgMS0yLTJWNWEyIDIgMCAwIDEgMi0yaDE0bS0uNSAxNS41di01LjNhMy4yNiAzLjI2IDAgMCAwLTMuMjYtMy4yNmMtLjg1IDAtMS44NC41Mi0yLjI4IDEuM3YtMS4xMWgtMi43OXY4LjM3aDIuNzl2LTQuOTNjMC0uNzcuNjItMS40IDEuMzktMS40YTEuNCAxLjQgMCAwIDEgMS40IDEuNHY0LjkzaDIuNzVNNi44OCA4LjU2YTEuNjggMS42OCAwIDAgMCAxLjY4LTEuNjhjMC0uOTMtLjc1LTEuNjktMS42OC0xLjY5YTEuNjkgMS42OSAwIDAgMC0xLjY5IDEuNjljMCAuOTMuNzYgMS42OCAxLjY5IDEuNjhtMS4zOSA5Ljk0di04LjM3SDUuNXY4LjM3aDIuNzd6Ii8%2BPC9zdmc%2B" alt="Connect on LinkedIn" />
   </a>
