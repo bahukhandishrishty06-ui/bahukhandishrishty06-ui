@@ -1,30 +1,30 @@
 <svg width="100%" viewBox="0 0 1200 176" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="footerTitle footerDesc">
   <title id="footerTitle">Closing Banner — Shrishty Bahukhandi</title>
-  <desc id="footerDesc">A soft lavender animated closing banner inviting collaboration and connection.</desc>
+  <desc id="footerDesc">A soft baby pink animated closing banner inviting collaboration and connection.</desc>
 
   <defs>
     <linearGradient id="footerBg" x1="0" y1="0" x2="1200" y2="176" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#FFFFFF"/>
-      <stop offset="50%" stop-color="#FAF7FF"/>
-      <stop offset="100%" stop-color="#F3ECFE"/>
+      <stop offset="50%" stop-color="#FFF7FA"/>
+      <stop offset="100%" stop-color="#FCE7F3"/>
     </linearGradient>
 
     <linearGradient id="topWave1" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#EDE9FE" stop-opacity="0.72"/>
-      <stop offset="50%" stop-color="#E9D5FF" stop-opacity="0.58"/>
-      <stop offset="100%" stop-color="#FCE7F3" stop-opacity="0.72"/>
+      <stop offset="0%" stop-color="#FCE7F3" stop-opacity="0.78"/>
+      <stop offset="50%" stop-color="#FBCFE8" stop-opacity="0.58"/>
+      <stop offset="100%" stop-color="#FFE4E6" stop-opacity="0.76"/>
     </linearGradient>
 
     <linearGradient id="topWave2" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#C4B5FD" stop-opacity="0.34"/>
-      <stop offset="50%" stop-color="#D8B4FE" stop-opacity="0.34"/>
-      <stop offset="100%" stop-color="#F5D0FE" stop-opacity="0.36"/>
+      <stop offset="0%" stop-color="#F9A8D4" stop-opacity="0.34"/>
+      <stop offset="50%" stop-color="#FBCFE8" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#FECDD3" stop-opacity="0.36"/>
     </linearGradient>
 
     <linearGradient id="footerBorder" x1="0" y1="0" x2="1200" y2="176" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#EDE9FE"/>
-      <stop offset="50%" stop-color="#DDD6FE"/>
-      <stop offset="100%" stop-color="#F5D0FE"/>
+      <stop offset="0%" stop-color="#FCE7F3"/>
+      <stop offset="50%" stop-color="#FBCFE8"/>
+      <stop offset="100%" stop-color="#F9A8D4"/>
     </linearGradient>
 
     <clipPath id="footerClip">
@@ -68,7 +68,7 @@
     </path>
 
     <!-- Closing Message -->
-    <text x="600" y="99" text-anchor="middle" class="heading" font-size="22" fill="#4C1D95">
+    <text x="600" y="99" text-anchor="middle" class="heading" font-size="22" fill="#9D174D">
       Thanks for stopping by.
     </text>
     <text x="600" y="128" text-anchor="middle" class="heading" font-size="14.5" font-weight="400" fill="#64748B">
@@ -76,8 +76,8 @@
     </text>
 
     <!-- Subtle Bottom Signature -->
-    <line x1="560" y1="143" x2="640" y2="143" stroke="#D8B4FE" stroke-width="1.2" stroke-linecap="round"/>
-    <text x="600" y="160" text-anchor="middle" class="caption" font-size="10.5" fill="#7C3AED" fill-opacity="0.82">
+    <line x1="560" y1="143" x2="640" y2="143" stroke="#F9A8D4" stroke-width="1.2" stroke-linecap="round"/>
+    <text x="600" y="160" text-anchor="middle" class="caption" font-size="10.5" fill="#DB2777" fill-opacity="0.86">
       SHRISHTY BAHUKHANDI  ·  DEHRADUN, INDIA
     </text>
   </g>
