@@ -71,7 +71,7 @@ I enjoy turning ideas into clean, reliable, and useful software. Right now, I'm 
 
 <div align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=python,html,css,git,github,vscode&theme=light&perline=6" alt="Python, HTML, CSS, Git, GitHub, and VS Code icons" />
+    <img src="https://skillicons.dev/icons?i=python,js,java,cpp,c,html,css,git,github,vscode&theme=light&perline=5" alt="Python, JavaScript, Java, C++, C, HTML, CSS, Git, GitHub, and VS Code icons" />
   </a>
 </div>
 
@@ -79,6 +79,10 @@ I enjoy turning ideas into clean, reliable, and useful software. Right now, I'm 
 
 <div align="center">
   <img src="https://img.shields.io/badge/Python%20%28Basics%29-FEF2F2?style=flat-square&labelColor=FEF2F2&color=FECACA&logo=python&logoColor=991B1B" alt="Python Basics" />
+  <img src="https://img.shields.io/badge/JavaScript-FEF2F2?style=flat-square&labelColor=FEF2F2&color=FECACA&logo=javascript&logoColor=991B1B" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Java-FEF2F2?style=flat-square&labelColor=FEF2F2&color=FECACA&logo=openjdk&logoColor=991B1B" alt="Java" />
+  <img src="https://img.shields.io/badge/C%2B%2B-FEF2F2?style=flat-square&labelColor=FEF2F2&color=FECACA&logo=cplusplus&logoColor=991B1B" alt="C++" />
+  <img src="https://img.shields.io/badge/C-FEF2F2?style=flat-square&labelColor=FEF2F2&color=FECACA&logo=c&logoColor=991B1B" alt="C" />
   <img src="https://img.shields.io/badge/HTML-FEF2F2?style=flat-square&labelColor=FEF2F2&color=FECACA&logo=html5&logoColor=991B1B" alt="HTML" />
   <img src="https://img.shields.io/badge/CSS-FEF2F2?style=flat-square&labelColor=FEF2F2&color=FECACA&logo=css&logoColor=991B1B" alt="CSS" />
   <img src="https://img.shields.io/badge/Git-FEF2F2?style=flat-square&labelColor=FEF2F2&color=FECACA&logo=git&logoColor=991B1B" alt="Git" />
